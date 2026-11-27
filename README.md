@@ -20,4 +20,4 @@ cd studio && npm run dev
 cd web && npm run dev
 ```
 
-The Studio runs at `http://localhost:3333` and the website at `http://localhost:3000` by default. Publish articles in Studio to populate the website. If the dataset is private, copy `web/.env.example` to `web/.env.local` and add a read-only Sanity API token.
+The Studio runs at `http://localhost:3333/studio` and the website at `http://localhost:3000` by default. Publish articles in Studio to populate the website. If the dataset is private, copy `web/.env.example` to `web/.env.local` and add a read-only Sanity API token.

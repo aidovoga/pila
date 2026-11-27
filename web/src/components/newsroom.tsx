@@ -139,7 +139,7 @@ export function HomePageView({data}: {data: HomeData}) {
 }
 
 function EmptyStories() {
-  return <div className="empty-stories"><span className="empty-mark">B</span><h2>Your newsroom is ready for its first story.</h2><p>Publish an Article in Sanity Studio and it will appear here.</p>{process.env.NODE_ENV === 'development' && <a href="http://localhost:3333/structure">Open the local Studio</a>}</div>
+  return <div className="empty-stories"><span className="empty-mark">B</span><h2>Your newsroom is ready for its first story.</h2><p>Publish an Article in Sanity Studio and it will appear here.</p>{process.env.NODE_ENV === 'development' && <a href="http://localhost:3333/studio/structure">Open the local Studio</a>}</div>
 }
 
 function ArchiveStory({story}: {story: Story}) {

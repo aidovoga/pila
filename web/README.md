@@ -4,7 +4,7 @@ The Next.js app reads published stories from the standalone Sanity Studio projec
 
 ## Run locally
 
-Start Sanity Studio from `studio/` with `npm run dev` (usually `http://localhost:3333`), then start this app from `web/` with `npm run dev` (usually `http://localhost:3000`).
+Start Sanity Studio from `studio/` with `npm run dev` (usually `http://localhost:3333/studio`), then start this app from `web/` with `npm run dev` (usually `http://localhost:3000`).
 
 The project ID and dataset have code fallbacks. If the dataset is private, copy `.env.example` to `.env.local` and set `SANITY_API_READ_TOKEN` to a **read-only** token. Do not prefix it with `NEXT_PUBLIC_` or commit `.env.local`.
 
